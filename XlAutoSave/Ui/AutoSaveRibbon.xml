@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="Ribbon_Load">
+	<ribbon>
+		<tabs>
+			<tab idMso="TabHome">
+				<group id="groupAutoSave" label="自動保存">
+					<toggleButton
+					  id="toggleButtonAutoSave"
+					  label="自動保存"
+					  size="large"
+					  onAction="OnToggleAutoSave"
+					  getPressed="GetToggleAutoSavePressed"
+					  screentip="自動保存の有効/無効を切り替えます"
+					  supertip="有効時は編集後しばらくしてから自動的に保存します" />
+				</group>
+			</tab>
+		</tabs>
+	</ribbon>
+</customUI>
+
